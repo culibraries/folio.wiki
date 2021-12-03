@@ -1,1 +1,1 @@
-* Purchase Order & Purchase Order Line Field Definitions
+* [Purchase Order and Purchase Order Line Field Definitions](https://github.com/culibraries/folio/wiki/Purchase-Order-and-Purchase-Order-Line-Field-Definitions)
