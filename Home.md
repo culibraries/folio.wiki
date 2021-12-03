@@ -17,7 +17,11 @@ To add a page/create new documentation
 3. Put in your documentation.
 4. Check to see what your documentation will look like by using the Preview Tab (next to the Write tab)
 5. Once you are satisfied, click Save Page
-6. Add your page to one of the existing menu pages (pages on the sidebar on the right) to make it easier for people to find. If you have an idea for a new sidebar item email James Fuller
+6. Copy the url of your new page
+7. Navigate to one of the existing menu pages (pages on the sidebar on the right)
+8. Click Edit
+9. Add your page as one of the items on the list by clicking on the link button, then adding the URL and link text.
+10. Preview and Save Page.
 
 To edit a page
 1. Navigate to the page you'd like to edit
