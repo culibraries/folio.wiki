@@ -1,5 +1,3 @@
-FOLIO Documentation
-
 [Home](https://github.com/culibraries/folio/wiki)<br/>
 System Administration<br/>
 Training documentation<br/>
@@ -13,7 +11,7 @@ FOLIO apps
 * Acquisitions: Orders<br/>
 * Acquisitions: Organizations<br/>
 * Acquisitions: Receiving<br/>
-* Acquisitions : Licenses<br/>
+* Acquisitions: Licenses<br/>
 * Electronic Resources: Agreements<br/>
 * Electronic Resources: eHoldings<br/>
 * Electronic Resources: eUsage<br/>
