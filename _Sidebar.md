@@ -9,7 +9,7 @@ FOLIO apps
 * Metadata: Inventory<br/>
 * Acquisitions: Finance<br/>
 * Acquisitions: Invoices<br/>
-* Acquisitions: Orders<br/>
+* [Acquisitions: Orders](https://github.com/culibraries/folio/wiki/Acquisitions:-Orders)<br/>
 * Acquisitions: Organizations<br/>
 * Acquisitions: Receiving<br/>
 * Acquisitions: Licenses<br/>
