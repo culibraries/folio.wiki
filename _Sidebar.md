@@ -1,5 +1,5 @@
 [Home](https://github.com/culibraries/folio/wiki)<br/>
-System Administration<br/>
+[System Administration](https://github.com/culibraries/folio/wiki/System-Administration)<br/>
 Training documentation<br/>
 Cross App Workflows<br/>
 FOLIO apps
