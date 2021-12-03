@@ -12,7 +12,7 @@ FOLIO apps
 * Acquisitions: Organizations<br/>
 * Acquisitions: Receiving<br/>
 * Acquisitions: Licenses<br/>
-* Electronic Resources: Agreements<br/>
+* [Electronic Resources: Agreements](https://github.com/culibraries/folio/wiki/Electronic-Resources:-Agreements)<br/>
 * Electronic Resources: eHoldings<br/>
 * Electronic Resources: eUsage<br/>
 * Reporting: Library Data Platform<br/>
