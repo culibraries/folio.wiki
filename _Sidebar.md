@@ -1,22 +1,23 @@
 FOLIO Documentation
 
 [Home](https://github.com/culibraries/folio/wiki)<br/>
-Training documentation<br/>
 System Administration<br/>
+Training documentation<br/>
 Cross App Workflows<br/>
 FOLIO apps<br/>
-Metadata: Data Export<br/>
-Metadata: Data Import<br/>
-Metadata: Inventory<br/>
-Acquisitions: Finance<br/>
-Acquisitions: Invoices<br/>
-Acquisitions: Orders<br/>
-Acquisitions: Organizations<br/>
-Acquisitions: Receiving<br/>
-Acquisitions : Licenses<br/>
-Electronic Resources: Agreements<br/>
-Electronic Resources: eHoldings<br/>
-Electronic Resources: eUsage<br/>
-Reporting: Library Data Platform<br/>
-Reporting: FOLIO Analytics<br/>
-System: Settings<br/>
+* Metadata: Data Export<br/>
+* Metadata: Data Import<br/>
+* Metadata: Inventory<br/>
+* Acquisitions: Finance<br/>
+* Acquisitions: Invoices<br/>
+* Acquisitions: Orders<br/>
+* Acquisitions: Organizations<br/>
+* Acquisitions: Receiving<br/>
+* Acquisitions : Licenses<br/>
+* Electronic Resources: Agreements<br/>
+* Electronic Resources: eHoldings<br/>
+* Electronic Resources: eUsage<br/>
+* Reporting: Library Data Platform<br/>
+* Reporting: FOLIO Analytics<br/>
+* System: Settings<br/>
+
