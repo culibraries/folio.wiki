@@ -1,4 +1,4 @@
-[Home](https://github.com/culibraries/folio/wiki)<br/>
+[Home](https://github.com/culibraries/folio/wiki/FOLIO-Documentation-Wiki)<br/>
 System Administration<br/>
 Training documentation<br/>
 Cross App Workflows<br/>
