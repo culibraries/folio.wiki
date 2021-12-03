@@ -4,7 +4,7 @@ FOLIO Documentation
 System Administration<br/>
 Training documentation<br/>
 Cross App Workflows<br/>
-FOLIO apps<br/>
+FOLIO apps
 * Metadata: Data Export<br/>
 * Metadata: Data Import<br/>
 * Metadata: Inventory<br/>
