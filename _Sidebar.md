@@ -2,6 +2,7 @@
 [System Administration](https://github.com/culibraries/folio/wiki/System-Administration)<br/>
 Training documentation<br/>
 Cross App Workflows<br/>
+Integrations<br/>
 FOLIO apps
 * Metadata: Data Export<br/>
 * Metadata: Data Import<br/>
