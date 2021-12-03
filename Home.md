@@ -1,9 +1,9 @@
 ## About FOLIO
 Welcome to the FOLIO documentation wiki! FOLIO is the LSP for the CU Boulder and CU Law Libraries.
 
-Chrome is the recommended browser for FOLIO
-
-FOLIO's sandbox environment: [https://sandbox-folio.colorado.edu/](https://sandbox-folio.colorado.edu/)
+* Chrome is the recommended browser for FOLIO
+* FOLIO's sandbox environment: [https://sandbox-folio.colorado.edu/](https://sandbox-folio.colorado.edu/)
+* Our current version is Iris
 
 To get appropriate user permissions to FOLIO please email James Fuller.
 ## Using the Project Wiki
