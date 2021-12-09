@@ -5,7 +5,7 @@ Welcome to the FOLIO documentation wiki! FOLIO is the LSP for the CU Boulder and
 * FOLIO's sandbox environment: [https://sandbox-folio.colorado.edu/](https://sandbox-folio.colorado.edu/)
 * Our current version is Iris
 
-To get appropriate user permissions to FOLIO please email James Fuller.
+To get appropriate user permissions to FOLIO please put in a [ServiceNow ticket](https://colorado.service-now.com/lib_landing.do) with Libraries Specific Applications and Technology
 ## Using the Project Wiki
 To get the the wiki from the [Project Board](https://github.com/orgs/culibraries/projects/12)
 1. Click on any card on the project board
