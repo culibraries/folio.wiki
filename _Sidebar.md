@@ -6,7 +6,7 @@ Cross App Workflows<br/>
 FOLIO apps
 * Metadata: Data Export<br/>
 * Metadata: Data Import<br/>
-* Metadata: Inventory<br/>
+* [Metadata: Inventory](https://github.com/culibraries/folio/wiki/Metadata:-Inventory)<br/>
 * Acquisitions: Finance<br/>
 * Acquisitions: Invoices<br/>
 * [Acquisitions: Orders](https://github.com/culibraries/folio/wiki/Acquisitions:-Orders)<br/>
