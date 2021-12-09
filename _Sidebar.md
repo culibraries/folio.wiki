@@ -1,6 +1,6 @@
 [Home](https://github.com/culibraries/folio/wiki)<br/>
 [System Administration](https://github.com/culibraries/folio/wiki/System-Administration)<br/>
-Training documentation<br/>
+[Training documentation](https://github.com/culibraries/folio/wiki/Training-documentation)<br/>
 Cross App Workflows<br/>
 [Integrations](https://github.com/culibraries/folio/wiki/Integrations)<br/>
 FOLIO apps
