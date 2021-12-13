@@ -8,6 +8,7 @@ FOLIO apps
 * Circulation: Check-out<br/>
 * Circulation: Circulation log<br/>
 * Circulation: Courses<br/>
+* Circulation: Users<br/>
 * Metadata: Codex Search
 * Metadata: Data Export<br/>
 * Metadata: Export manager<br/>
