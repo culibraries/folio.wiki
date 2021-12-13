@@ -4,7 +4,7 @@
 Cross App Workflows<br/>
 [Integrations](https://github.com/culibraries/folio/wiki/Integrations)<br/>
 FOLIO apps
-* Circulation: Check-in<br/>
+* [Circulation: Check-in](https://github.com/culibraries/folio/wiki/Circulation:-Check-in)<br/>
 * Circulation: Check-out<br/>
 * Circulation: Circulation log<br/>
 * Circulation: Courses<br/>
