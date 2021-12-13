@@ -4,7 +4,13 @@
 Cross App Workflows<br/>
 [Integrations](https://github.com/culibraries/folio/wiki/Integrations)<br/>
 FOLIO apps
+* Circulation: Check-in<br/>
+* Circulation: Check-out<br/>
+* Circulation: Circulation log<br/>
+* Circulation: Courses<br/>
+* Metadata: Codex Search
 * Metadata: Data Export<br/>
+* Metadata: Export manager<br/>
 * Metadata: Data Import<br/>
 * [Metadata: Inventory](https://github.com/culibraries/folio/wiki/Metadata:-Inventory)<br/>
 * Acquisitions: Finance<br/>
@@ -12,10 +18,13 @@ FOLIO apps
 * [Acquisitions: Orders](https://github.com/culibraries/folio/wiki/Acquisitions:-Orders)<br/>
 * Acquisitions: Organizations<br/>
 * Acquisitions: Receiving<br/>
+* Acquisitions: Requests
 * Acquisitions: Licenses<br/>
 * [Electronic Resources: Agreements](https://github.com/culibraries/folio/wiki/Electronic-Resources:-Agreements)<br/>
 * Electronic Resources: eHoldings<br/>
+* Electronic Resources: ERM comparisons<br/>
 * Electronic Resources: eUsage<br/>
+* Electronic Resources: Local KB admin<br/>
 * Reporting: Library Data Platform<br/>
 * Reporting: FOLIO Analytics<br/>
 * System: Settings<br/>
