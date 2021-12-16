@@ -14,7 +14,7 @@ FOLIO apps
 * Metadata: Export manager<br/>
 * Metadata: Data Import<br/>
 * [Metadata: Inventory](https://github.com/culibraries/folio/wiki/Metadata:-Inventory)<br/>
-* Acquisitions: Finance<br/>
+* [Acquisitions: Finance](https://github.com/culibraries/folio/wiki/Acquisitions:-Finance)<br/>
 * Acquisitions: Invoices<br/>
 * [Acquisitions: Orders](https://github.com/culibraries/folio/wiki/Acquisitions:-Orders)<br/>
 * Acquisitions: Organizations<br/>
