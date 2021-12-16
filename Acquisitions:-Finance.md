@@ -5,9 +5,9 @@ Fiscal Years → Ledgers → Funds → Budgets
 
 **Fiscal Year** is the financial year. It may be determined by the University or might be determined by internal dates. For example, in Sierra the fiscal year differs slightly from the University dates because campus fiscal close activities extend into July and we may not be able to close the fiscal year in Sierra until we reconcile with campus close activities. 
 
-**Ledgers **are generally modeled after the CU Boulder Fund Accounting structure, with some exceptions such as the Arts & Sciences Faculty Startup funds and Library Materials funds which have a significant number of related funds to warrant their own ledgers.
+**Ledgers ** are generally modeled after the CU Boulder Fund Accounting structure, with some exceptions such as the Arts & Sciences Faculty Startup funds and Library Materials funds which have a significant number of related funds to warrant their own ledgers.
 
-**Funds **must be associated with a specific speedtype. Most funds and speedtypes should have a one-to-one relationship, with the exception of Library Materials and Arts & Sciences Faculty funds.
+**Funds ** must be associated with a specific speedtype. Most funds and speedtypes should have a one-to-one relationship, with the exception of Library Materials and Arts & Sciences Faculty funds.
 
 **Groups**
 Funds can be grouped into Groups.
