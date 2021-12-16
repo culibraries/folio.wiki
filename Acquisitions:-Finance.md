@@ -9,15 +9,17 @@ Fiscal Years → Ledgers → Funds → Budgets
 
 **Funds** must be associated with a specific speedtype. Most funds and speedtypes should have a one-to-one relationship, with the exception of Library Materials and Arts & Sciences Faculty funds.
 
+**Budgets** Budgets are allocation amounts plus the parameters and rules, if any, about the allocation, encumbrances, or expenditures.
+
 **Groups**
 Funds can be grouped into Groups.
 Groups can cross ledgers and pull together funds from multiple ledgers
 Funds can have more than one Group.
 
 **Acquisition Units**
-Ledgers, Funds, and Budgets can be identified as pertaining to an Acquisition Unit. For our current purposes, we will establish a CU Boulder Acquisition Unit in the event that Law’s budget and financial structure is also incorporate into this model in FOLIO.
+Ledgers, Funds, and Budgets can be identified as pertaining to an Acquisition Unit. For our current purposes, we will establish a CU Boulder Acquisition Unit in the event that Law’s budget and financial structure is also incorporate into our (version?/instance?) of FOLIO.
 
-In this model there would be one Fiscal Year pertaining to both Law & CU Boulder, but multiple ledgers, funds, budgets for each Acquisition Unit - CU Boulder & Law.
+Identifying ledgers, funds, and budgets to specific Acquisition Units prevents users from outside the Acquisition Unit from editing, expending, or altering finance data. CU Boulder and Law would be able to view each others ledgers and funds, but could not apply a fund accidentally to a purchase order line, for example.
 
 # Translation from Sierra
 The FOLIO Finance structure translates well from the existing Sierra fund structure.
