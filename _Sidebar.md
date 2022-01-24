@@ -17,7 +17,7 @@ FOLIO apps
 * [Acquisitions: Finance](https://github.com/culibraries/folio/wiki/Acquisitions:-Finance)<br/>
 * Acquisitions: Invoices<br/>
 * [Acquisitions: Orders](https://github.com/culibraries/folio/wiki/Acquisitions:-Orders)<br/>
-* Acquisitions: Organizations<br/>
+* [Acquisitions: Organizations](https://github.com/culibraries/folio/wiki/Acquisitions:-Organizations)<br/>
 * Acquisitions: Receiving<br/>
 * Acquisitions: Requests
 * Acquisitions: Licenses<br/>
