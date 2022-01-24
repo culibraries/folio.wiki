@@ -1,1 +1,1 @@
-Acquisitions: Organizations
+[CU Boulder acquisitions mapping](https://docs.google.com/spreadsheets/d/1CeyxObuYX9Yhyinqgq9RJ6MYauhRx6QmMLuiZ5eRdyE/edit#gid=1448803933)
