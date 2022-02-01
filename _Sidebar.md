@@ -3,6 +3,7 @@
 [Training documentation](https://github.com/culibraries/folio/wiki/Training-documentation)<br/>
 Cross App Workflows<br/>
 [Integrations](https://github.com/culibraries/folio/wiki/Integrations)<br/>
+[EBSCO Discovery Service](https://github.com/culibraries/folio/wiki/EBSCO-Discovery-Service)<br/>
 FOLIO apps
 * [Circulation: Check-in](https://github.com/culibraries/folio/wiki/Circulation:-Check-in)<br/>
 * Circulation: Check-out<br/>
